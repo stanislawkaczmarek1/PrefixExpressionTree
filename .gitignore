@@ -1,0 +1,24 @@
+# -----------------------
+**/x64/
+**/Debug/
+**/Release/
+build/
+bin/
+
+# -----------------------
+.vs/
+*.user
+*.suo
+*.userosscache
+*.VC.db
+*.ipch
+*.opensdf
+*.sdf
+
+# -----------------------
+*.swp
+*.swo
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
